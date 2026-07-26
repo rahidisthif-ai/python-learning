@@ -28,12 +28,12 @@ Open a terminal in `python-learning`:
 cd C:\Users\DELL\Desktop\python-learning
 ```
 
-### 1) Functions Class 2
+### 1) Functions
 
 Run **all** function examples:
 
 ```powershell
-python run_functions_class_2.py
+python run_functions.py
 ```
 
 Or run **one topic** at a time:
