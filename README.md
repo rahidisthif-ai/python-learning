@@ -170,11 +170,6 @@ git config --global user.name
 git config --global user.email
 ```
 
-Your machine currently shows:
-
-- **name:** `Samseerasamseera`
-- **email:** `samshisam87@gmail.com`
-
 ### Update to your GitHub account
 
 Replace with your real GitHub name and the email linked to GitHub:
