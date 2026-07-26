@@ -212,13 +212,3 @@ git checkout main
 git push -u origin main
 ```
 
-Create the empty repo first at: https://github.com/new  
-Owner: `rahidisthif-ai` · Name: `python-learning` · No README.
-
----
-
-## Notes
-
-- Always run commands from the **project root** (`python-learning`) so imports like `from functions...` work.
-- Interactive files wait for keyboard input in the terminal.
-- Assignments intentionally contain blanks (`__________`) until you complete them.
